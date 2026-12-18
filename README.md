@@ -55,3 +55,8 @@ Use separate browsers or private windows to be signed in as several roles at onc
 14. Change settings (service charge, organizer registration) and confirm the effect.
 15. Each role: edit profile, change password, log out, then try /admin (must go to login).
 16. Check the pages at phone width, and Download/Print ticket.
+
+
+## Project Demo Video
+Watch the complete demonstration of Darshanease:
+https://drive.google.com/file/d/1XfmtLSSvMiB2PD6kFPV3tUB7V9mBKbni/view?usp=sharing

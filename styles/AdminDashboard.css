@@ -1,0 +1,5 @@
+/* Admin-only: darker sidebar, gold accent, table thumbnails */
+.dx-admin .dx-side{background:linear-gradient(180deg,#2b1d16,#4a1010)}
+.dx-admin .dx-side nav a.active{background:var(--gold);color:var(--ink)}
+.dx-admin .dx-stat{border-left-color:var(--maroon)}
+.dx-tcell{display:flex;align-items:center;gap:10px}.dx-thumb{width:48px;height:36px;border-radius:8px;object-fit:cover;flex:none}.dx-thumb.img-fb{min-height:0;font-size:1.2rem}

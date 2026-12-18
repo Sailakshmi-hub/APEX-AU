@@ -1,0 +1,4 @@
+/* Organizer-only: temple cards */
+.dx-temples{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.dx-temple{border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:#fff;display:flex;flex-direction:column;transition:.25s}.dx-temple:hover{transform:translateY(-4px);box-shadow:0 12px 28px rgba(107,26,26,.15)}
+.dx-temple-img{width:100%;height:150px;object-fit:cover}.dx-temple-img.img-fb{height:150px}.dx-temple-b{padding:16px;display:grid;gap:8px}.dx-temple-b h3{font-size:1.3rem}.dx-chips{display:flex;flex-wrap:wrap;gap:6px}
