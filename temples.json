@@ -1,0 +1,196 @@
+[
+ {
+  "id": "tirumala",
+  "name": "Tirumala Venkateswara Temple",
+  "city": "Tirupati",
+  "state": "Andhra Pradesh",
+  "img": "/images/tirumala.jpg",
+  "desc": "The abode of Lord Venkateswara on the seven hills of Tirumala, one of the most visited pilgrimage sites in the world.",
+  "timings": "3:00 AM – 12:45 AM(late night)",
+  "types": [
+   {
+    "name": "Free Darshan",
+    "price": 0
+   },
+   {
+    "name": "Special Entry",
+    "price": 300
+   },
+   {
+    "name": "VIP Break",
+    "price": 500
+   }
+  ],
+  "tips": [
+   "Carry a valid photo ID (Aadhaar / Voter ID / Passport) for every devotee.",
+   "Reach the temple 45 minutes before your slot.",
+   "Traditional dress is required; shorts and sleeveless tops are not allowed.",
+   "Mobile phones, cameras and leather items may not be allowed inside."
+  ]
+ },
+ {
+  "id": "srisailam",
+  "name": "Srisailam Mallikarjuna Temple",
+  "city": "Srisailam",
+  "state": "Andhra Pradesh",
+  "img": "/images/srisailam.jpg",
+  "desc": "A Jyotirlinga and Shakti Peetha set in the Nallamala forest on the banks of the Krishna river.",
+  "timings": "4:30 AM – 10:00 PM",
+  "types": [
+   {
+    "name": "Free Darshan",
+    "price": 0
+   },
+   {
+    "name": "Special Entry",
+    "price": 150
+   },
+   {
+    "name": "Abhishekam",
+    "price": 500
+   },
+   {
+    "name": "VIP Break",
+    "price": 1000
+   }
+  ],
+  "tips": [
+   "Carry a valid photo ID (Aadhaar / Voter ID / Passport) for every devotee.",
+   "Reach the temple 45 minutes before your slot.",
+   "Traditional dress is required; shorts and sleeveless tops are not allowed.",
+   "Mobile phones, cameras and leather items may not be allowed inside."
+  ]
+ },
+ {
+  "id": "srikalahasti",
+  "name": "Srikalahasti Temple",
+  "city": "Srikalahasti",
+  "state": "Andhra Pradesh",
+  "img": "/images/srikalahasti.jpg",
+  "desc": "Famed as Rahu-Ketu Kshetra, this ancient Shiva temple sits beside the Swarnamukhi river.",
+  "timings": "5:00 AM – 9:00 PM",
+  "types": [
+   {
+    "name": "Free Darshan",
+    "price": 0
+   },
+   {
+    "name": "Special Entry",
+    "price": 200
+   },
+   {
+    "name": "Rahu-Ketu Pooja",
+    "price": 750
+   },
+   {
+    "name": "VIP Break",
+    "price": 1500
+   }
+  ],
+  "tips": [
+   "Carry a valid photo ID (Aadhaar / Voter ID / Passport) for every devotee.",
+   "Reach the temple 45 minutes before your slot.",
+   "Traditional dress is required; shorts and sleeveless tops are not allowed.",
+   "Mobile phones, cameras and leather items may not be allowed inside."
+  ]
+ },
+ {
+  "id": "kashi",
+  "name": "Kashi Vishwanath Temple",
+  "city": "Varanasi",
+  "state": "Uttar Pradesh",
+  "img": "/images/kashi.jpg",
+  "desc": "One of the twelve Jyotirlingas, on the western bank of the Ganga in the holy city of Varanasi.",
+  "timings": "3:00 AM – 11:00 PM",
+  "types": [
+   {
+    "name": "Free Darshan",
+    "price": 0
+   },
+   {
+    "name": "Sugam Darshan",
+    "price": 300
+   },
+   {
+    "name": "Mangala Aarti",
+    "price": 500
+   },
+   {
+    "name": "VIP Break",
+    "price": 1100
+   }
+  ],
+  "tips": [
+   "Carry a valid photo ID (Aadhaar / Voter ID / Passport) for every devotee.",
+   "Reach the temple 45 minutes before your slot.",
+   "Traditional dress is required; shorts and sleeveless tops are not allowed.",
+   "Mobile phones, cameras and leather items may not be allowed inside."
+  ]
+ },
+ {
+  "id": "meenakshi",
+  "name": "Meenakshi Amman Temple",
+  "city": "Madurai",
+  "state": "Tamil Nadu",
+  "img": "/images/meenakshi.jpg",
+  "desc": "A Dravidian masterpiece with towering gopurams dedicated to Goddess Meenakshi and Lord Sundareswarar.",
+  "timings": "5:00 AM – 10:00 PM",
+  "types": [
+   {
+    "name": "Free Darshan",
+    "price": 0
+   },
+   {
+    "name": "Special Entry",
+    "price": 100
+   },
+   {
+    "name": "Archana",
+    "price": 250
+   },
+   {
+    "name": "VIP Break",
+    "price": 500
+   }
+  ],
+  "tips": [
+   "Carry a valid photo ID (Aadhaar / Voter ID / Passport) for every devotee.",
+   "Reach the temple 45 minutes before your slot.",
+   "Traditional dress is required; shorts and sleeveless tops are not allowed.",
+   "Mobile phones, cameras and leather items may not be allowed inside."
+  ]
+ },
+ {
+  "id": "somnath",
+  "name": "Somnath Temple",
+  "city": "Somnath",
+  "state": "Gujarat",
+  "img": "/images/somnath.jpg",
+  "desc": "The first among the twelve Jyotirlinga shrines of Lord Shiva",
+  "timings": "6:00 AM –10:00 PM and ",
+  "types": [
+   {
+    "name": "Free Darshan",
+    "price": 0
+   },
+   {
+    "name": "Mukh Darshan",
+    "price": 100
+   },
+   {
+    "name": "Aarti Entry",
+    "price": 200
+   },
+   {
+    "name": "VIP Break",
+    "price": 900
+   }
+  ],
+  "tips": [
+   "Carry a valid photo ID (Aadhaar / Voter ID / Passport) for every devotee.",
+   "Reach the temple 45 minutes before your slot.",
+   "Traditional dress is required; shorts and sleeveless tops are not allowed.",
+   "Mobile phones, cameras and leather items may not be allowed inside."
+  ]
+ }
+]
